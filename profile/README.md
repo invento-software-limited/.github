@@ -13,7 +13,7 @@
 [![Website](https://img.shields.io/badge/Website-invento.com.bd-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.invento.com.bd)
 [![Frappe Partner](https://img.shields.io/badge/Frappe-Certified%20Partner-0089FF?style=for-the-badge&logo=frappe&logoColor=white)](https://frappe.io/partners/Bangladesh/Invento%20Software%20Limited)
 [![Odoo Ready Partner](https://img.shields.io/badge/Odoo-Ready%20Partner-9C5FFF?style=for-the-badge&logo=odoo&logoColor=white)](https://www.odoo.com/partners/invento-software-limited-2877829?country_id=19)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Invento%20Software-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/invento-bangladesh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Invento%20Software-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/inventosoft/)
 [![Facebook](https://img.shields.io/badge/Facebook-Invento%20Software-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/inventobangladesh)
 [![Instagram](https://img.shields.io/badge/Instagram-lifeatinvento-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lifeatinvento/)
 [![YouTube](https://img.shields.io/badge/YouTube-Invento-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCZCPAkj3-g3-tSKkrjTcF1g)
@@ -116,10 +116,10 @@ Over the years we have worked with **300+ clients** worldwide, including HSBC, R
 
 <div align="center">
 
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/HSBC.png" alt="HSBC - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Radisson.png" alt="Radisson Hotel Group - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Syngenta.png" alt="Syngenta - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Forever.png" alt="Forever Living Products - Invento client" height="40" />
+<img src="./assets/img/clients/hsbc.png" alt="HSBC - Invento client" height="50" />&nbsp;&nbsp;
+<img src="./assets/img/clients/radisson.png" alt="Radisson Hotel Group - Invento client" height="50" />&nbsp;&nbsp;
+<img src="./assets/img/clients/syngenta.png" alt="Syngenta - Invento client" height="50" />&nbsp;&nbsp;
+<img src="./assets/img/clients/forever.png" alt="Forever Living Products - Invento client" height="50" />
 
 </div>
 
@@ -130,18 +130,18 @@ Over the years we have worked with **300+ clients** worldwide, including HSBC, R
 <table>
 <tr>
 <td width="50%">
-<a href="https://invento.com.bd/work/field-force-mobile-app-for-best-in-brands/">
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Fieldforce_BiB-1-min.png" alt="Field force mobile app case study for Best In Brands" width="100%"/>
+<a href="https://invento.com.bd/work/erp-software-for-cosmetics-stores-bd-budget-beauty/">
+<img src="https://invento.com.bd/wp-content/uploads/2026/11/bbb-cosmetics-store-consultation-stock.webp" alt="BD Budget Beauty cosmetics store running ERPNext - Invento case study" width="100%"/>
 </a>
-<b><a href="https://invento.com.bd/work/field-force-mobile-app-for-best-in-brands/">Field Force Mobile App — Best In Brands</a></b><br/>
-Custom sales force management solution used to run an entire field sales team and process.
+<b><a href="https://invento.com.bd/work/erp-software-for-cosmetics-stores-bd-budget-beauty/">BD Budget Beauty — ERPNext for 22+ Cosmetics Outlets</a></b><br/>
+Campaign pricing, day-end closing and stock for 22+ beauty outlets on ERPNext, with custom work by Invento.
 </td>
 <td width="50%">
-<a href="https://invento.com.bd/work/cloudbook-retail-saas-platform/">
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Cloudbook-1-min.png" alt="Cloudbook retail SaaS platform case study" width="100%"/>
+<a href="https://invento.com.bd/work/quintessa-erpnext-marine-procurement/">
+<img src="https://invento.com.bd/wp-content/uploads/2026/11/superyacht-moored-at-sunset.webp" alt="Quintessa yacht supply ERPNext marine procurement - Invento case study" width="100%"/>
 </a>
-<b><a href="https://invento.com.bd/work/cloudbook-retail-saas-platform/">Cloudbook — Retail SaaS Platform</a></b><br/>
-A SaaS-based retail platform that lets any retailer spin up their own shop and manage operations in minutes.
+<b><a href="https://invento.com.bd/work/quintessa-erpnext-marine-procurement/">Quintessa — ERPNext for Marine Procurement</a></b><br/>
+A yacht supply company reads parts requests with AI, prices them from supplier quotes and bills export orders in ERPNext.
 </td>
 </tr>
 </table>
