@@ -6,7 +6,7 @@
 
 ### Custom Software Development, ERPNext Implementation & Enterprise Solutions Company in Bangladesh
 
-**Building robust ERP, POS, web, and mobile software since 2013 — 100+ clients across 13+ countries.**
+**Building ERP, POS, web and mobile software since 2014, for 300+ clients in 15+ countries.**
 
 <br/>
 
@@ -28,16 +28,16 @@
 
 ## 🏢 About Invento Software Limited
 
-**Invento Software Limited** is a Dhaka, Bangladesh-based custom software development and enterprise solutions company. Founded in **2013**, Invento specializes in **ERPNext / Frappe Framework implementation**, **Odoo ERP consulting**, **POS software solutions**, **e-commerce development**, **web application development**, and **mobile app development** for businesses across retail, hospitality, manufacturing, distribution, finance, and healthcare.
+**Invento Software Limited** is a Dhaka, Bangladesh-based custom software development and enterprise solutions company. Founded in **2014**, Invento specializes in **ERPNext / Frappe Framework implementation**, **Odoo ERP consulting**, **POS software solutions**, **e-commerce development**, **web application development**, and **mobile app development** for businesses across retail, hospitality, manufacturing, distribution, finance, and healthcare.
 
-As a **certified Frappe Partner** and **Odoo Ready Partner**, our engineering team has delivered **100+ ERP and POS implementations** for clients across **13+ countries**, maintaining a **90% success rate** in enterprise software implementation. Invento started as a 3-person web design studio and has grown into a **40+ person team** of software engineers, business analysts, and creative designers.
+As a **certified Frappe Partner** and **Odoo Ready Partner**, our engineering team has completed **300+ projects** for clients in **15+ countries**, including **40+ ERPNext and Odoo implementations** and **100+ retail POS** projects. Invento started as a 3-person web design studio and has grown into a **team of 45** software engineers, business analysts and creative designers.
 
 <table>
 <tr>
 <td align="center" width="25%">🌏<br/><b>Headquarters</b><br/>New DOHS, Mohakhali, Dhaka</td>
-<td align="center" width="25%">🚀<br/><b>Founded</b><br/>2013</td>
-<td align="center" width="25%">👥<br/><b>Team Size</b><br/>40+ Engineers & Designers</td>
-<td align="center" width="25%">🤝<br/><b>Partnerships</b><br/>Frappe & Odoo Certified</td>
+<td align="center" width="25%">🚀<br/><b>Founded</b><br/>2014</td>
+<td align="center" width="25%">👥<br/><b>Team</b><br/>45 engineers, analysts and designers</td>
+<td align="center" width="25%">🤝<br/><b>Partnerships</b><br/>Frappe Certified Partner · Odoo Ready Partner</td>
 </tr>
 </table>
 
@@ -48,11 +48,11 @@ As a **certified Frappe Partner** and **Odoo Ready Partner**, our engineering te
 <table>
 <tr>
 <td width="60"><img src="./assets/svg/icon-erp.svg" width="44" alt="ERP software icon" /></td>
-<td><b>ERP Software (ERPNext & Odoo)</b><br/>Custom ERP implementation, DocType design, workflow automation, and business process consulting on open-source ERP frameworks.</td>
+<td><b>ERP Software (ERPNext & Odoo)</b><br/>ERPNext and Odoo implementation, customisation, workflow automation and business process consulting.</td>
 </tr>
 <tr>
 <td width="60"><img src="./assets/svg/icon-pos.svg" width="44" alt="POS software icon" /></td>
-<td><b>POS Software Solutions</b><br/>Retail and restaurant point-of-sale systems with 100+ live implementations across Bangladesh.</td>
+<td><b>POS Software Solutions</b><br/>Retail and restaurant point-of-sale systems, with 100+ retail POS projects delivered.</td>
 </tr>
 <tr>
 <td width="60"><img src="./assets/svg/icon-web.svg" width="44" alt="Website design and development icon" /></td>
@@ -106,33 +106,20 @@ As a **certified Frappe Partner** and **Odoo Ready Partner**, our engineering te
 
 </div>
 
-We are a recognized **[Frappe Certified Partner](https://frappe.io/partners/Bangladesh/Invento%20Software%20Limited)** and **[Odoo Ready Partner](https://www.odoo.com/partners/invento-software-limited-2877829?country_id=19)**, trusted to implement, customize, and support two of the world's leading open-source ERP ecosystems.
+We are a recognized **[Frappe Certified Partner](https://frappe.io/partners/Bangladesh/Invento%20Software%20Limited)** and **[Odoo Ready Partner](https://www.odoo.com/partners/invento-software-limited-2877829?country_id=19)**, trusted to implement, customise and support ERPNext and Odoo.
 
 ---
 
 ## 🏆 Trusted By
 
-Over the years we have worked with **100+ clients** worldwide, including well-known names such as Radisson, HSBC, Syngenta, Envoy, and Square.
+Over the years we have worked with **300+ clients** worldwide, including HSBC, Radisson Hotel Group, Syngenta and Forever Living Products.
 
 <div align="center">
 
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Radisson.png" alt="Radisson - Invento client" height="40" />&nbsp;&nbsp;
 <img src="https://invento.com.bd/wp-content/uploads/2024/01/HSBC.png" alt="HSBC - Invento client" height="40" />&nbsp;&nbsp;
+<img src="https://invento.com.bd/wp-content/uploads/2024/01/Radisson.png" alt="Radisson Hotel Group - Invento client" height="40" />&nbsp;&nbsp;
 <img src="https://invento.com.bd/wp-content/uploads/2024/01/Syngenta.png" alt="Syngenta - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Envoy.png" alt="Envoy - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Square.png" alt="Square - Invento client" height="40" />
-<br/><br/>
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/BIB.png" alt="Best In Brands - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/UFI.png" alt="UFI - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Sundora.png" alt="Sundora - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/PPSD.png" alt="PPSD - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/FSA.png" alt="FSA - Invento client" height="40" />
-<br/><br/>
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Merchant.png" alt="Merchant - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/IC.png" alt="International Club - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Tamishna.png" alt="Tamishna - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/01/Forever.png" alt="Forever - Invento client" height="40" />&nbsp;&nbsp;
-<img src="https://invento.com.bd/wp-content/uploads/2024/02/HAPTEX.png" alt="Haptex - Invento client" height="40" />
+<img src="https://invento.com.bd/wp-content/uploads/2024/01/Forever.png" alt="Forever Living Products - Invento client" height="40" />
 
 </div>
 
@@ -176,7 +163,7 @@ We actively contribute Frappe/ERPNext apps back to the open-source community. Ex
 | [**ERPNext-Bangladesh-VAT-Compliance**](https://github.com/invento-software-limited/ERPNext-Bangladesh-VAT-Compliance) | VAT compliance tooling for ERPNext tailored to Bangladesh NBR regulations |
 | [**quickbooks_master_sync**](https://github.com/invento-software-limited/quickbooks_master_sync) | Syncs master data from QuickBooks Online into ERPNext |
 
-⭐ **[View all 18 repositories →](https://github.com/orgs/invento-software-limited/repositories)**
+⭐ **[View all repositories →](https://github.com/orgs/invento-software-limited/repositories)**
 
 ---
 
